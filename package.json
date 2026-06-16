@@ -45,7 +45,7 @@
     "eslint-plugin-sql": "^3.4.1",
     "globals": "^17.4.0",
     "json-server": "^1.0.0-beta.15",
-    "vite": "^8.0.1",
+    "vite": "^8.0.16",
     "wait-on": "^9.0.5"
   }
 }
